@@ -22,7 +22,7 @@ public:
 		currentSum = currentSum - queue[ tail ] + val;
 		head = ( head + 1 ) % queue.size();
 		queue[ head ] = val;
-		return currentSum / min( count,( int )queue.size() );
+		return currentSum / min( count,static_cast<int>( queue.size() ) );
 	}
 	int count = 0;
 	int head = 0;
