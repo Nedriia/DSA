@@ -124,8 +124,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="CircuclarQueue.cpp" />
+    <ClCompile Include="DFS.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="MonotonicStack.cpp" />
+    <ClCompile Include="MultisetExemple.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
