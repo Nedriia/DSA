@@ -124,7 +124,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="CircuclarQueue.cpp" />
-    <ClCompile Include="DFS.cpp" />
+    <ClCompile Include="Tree.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="MonotonicStack.cpp" />
     <ClCompile Include="MultisetExemple.cpp" />
